@@ -1,0 +1,27 @@
+race:
+  name: "Sample Stakes"
+  track: "Example Park"
+  surface: "turf"
+  distance_furlongs: 8.0
+  date: "2026-03-20"
+field:
+  - horse: "Swift Runner"
+    post: 1
+    odds_decimal: 3.0
+    notes: "Front-runner, good on firm turf"
+  - horse: "Late Charge"
+    post: 2
+    odds_decimal: 4.5
+    notes: "Closer, needs pace"
+  - horse: "Steady Eddy"
+    post: 3
+    odds_decimal: 6.0
+    notes: "Versatile, consistent"
+mirofish:
+  agents: 16
+  rounds: 4
+  max_tokens: 800
+  personas: ["pace-focused", "form-tracker", "trip-notes", "contrarian", "weather" ]
+  temperature: 0.7
+output:
+  path: "reports/mirofish/sample_stakes.json"
